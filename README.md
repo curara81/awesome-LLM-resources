@@ -1047,6 +1047,28 @@ MCP工具聚合：
 15. [modelscope/mcp](https://modelscope.cn/mcp)
 16. [mcpm.sh](https://github.com/pathintegral-institute/mcpm.sh)
 
+### Instagram API × MCP / LLM 集成
+
+> Instagram Graph API 支持通过 MCP 服务器与 LLM 集成，实现内容发布、评论管理、数据分析等功能。**仅适用于 Business/Creator 专业账号**，需通过 Meta Developer 审核。
+
+| 功能 | 支持情况 | 说明 |
+|------|----------|------|
+| **发布内容 (Posting)** | ✅ 支持 | 图片、视频、轮播、Reels、Stories |
+| **评论管理 (Comments)** | ✅ 支持 | 读取、回复、删除、隐藏评论 |
+| **私信 DM** | ✅ 支持 | 通过 Instagram Messaging API |
+| **数据洞察 (Insights)** | ✅ 支持 | 触达率、展示次数、互动数据 |
+| **删除/编辑帖子** | ⚠️ 限制 | 可删除；标题修改有限制 |
+| **点赞/关注自动化** | ❌ 禁止 | 违反 Meta 服务条款 |
+
+**注意事项：**
+- 个人账号的 Basic Display API 已于 2024 年废弃
+- 需要注册 Meta Developer App 并通过 App Review
+- 有请求频率限制（Rate Limit）
+
+**相关 MCP 服务器：**
+1. [instagram-mcp (smithery)](https://smithery.ai/server/@media-mcp/instagram-mcp): Instagram Graph API MCP 服务器，支持发帖、评论、洞察管理
+2. [meta-mcp](https://smithery.ai/server/@meta/meta-mcp): Meta 官方 MCP，支持 Instagram 和 Facebook 业务管理
+
 <div align="right">
     <b><a href="#Contents">↥ back to top</a></b>
 </div>
