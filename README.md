@@ -1055,6 +1055,7 @@ MCP工具聚合：
 
 1. [Agent Skills (Claude Skills) 详细攻略，一期视频精通](https://www.bilibili.com/video/BV1HuiyBQE9G)
 2. [OpenClaw](https://docs.openclaw.ai/zh-CN)
+3. [Hallmark — 안티 AI 슬롭 디자인 스킬 (Anti AI-Slop Design Skill)](https://youtube.com/shorts/zgga1-t2qAY)
 
 
 1. [awesome-claude-skills](https://github.com/ComposioHQ/awesome-claude-skills)
